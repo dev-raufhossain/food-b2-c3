@@ -1,0 +1,18 @@
+.top-header a{
+    text-decoration: none;
+    color: black;
+}
+
+.top-header{
+        height: 40px;
+        padding: 10px 0;
+}
+
+.custom-slider{
+    height: 450px;
+}
+
+.custom-slider .carousel-item img{
+    height: 450px;
+    object-fit: cover;
+}
